@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { JournalExperience } from "@/components/EditorialRouteScenes";
+import { JournalExperience } from "@/components/BriefAlignedRouteScenes";
 import MarketingShell from "@/components/MarketingShell";
 
 export const metadata: Metadata = {
   title: "The MYNE Journal | Functional Coffee & Wellness",
-  description: "A practical journal about functional coffee, mushroom extracts, and small rituals for better mornings.",
+  description: "Simple answers about digestion, focus, energy, functional mushrooms, and the making of MYNE.",
 };
 
 export default function BlogPage() {

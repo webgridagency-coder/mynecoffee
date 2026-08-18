@@ -30,7 +30,7 @@ export default function Footer() {
                   alt="MYNE Emblem"
                   width={44}
                   height={44}
-                  className="object-contain h-10 sm:h-11 w-auto group-hover:scale-105 transition-transform"
+                  className="h-10 w-10 object-contain transition-transform group-hover:scale-105 sm:h-11 sm:w-11"
                 />
               </div>
               <div className="relative flex items-center">
@@ -45,7 +45,7 @@ export default function Footer() {
             </Link>
 
             <p className="text-xs text-[#5C3222] leading-relaxed max-w-xs font-sans font-medium">
-              100% micro-ground Arabica infused with clinical Turkey Tail, Lion&apos;s Mane, and Cordyceps extracts for sustained ATP energy, focus, and zero stomach acidity.
+              A delicious instant mushroom coffee designed to support digestion, focus, and steady energy as part of a simple everyday routine.
             </p>
 
             {/* Official Social Channels */}
@@ -111,12 +111,12 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 text-xs text-[#5C3222] font-medium">
               <li>
-                <Link href="/shop/rich-mocha" className="hover:text-[#27140C] transition-colors">
+                <Link href="/shop#rich-mocha" className="hover:text-[#27140C] transition-colors">
                   Rich Mocha (100g)
                 </Link>
               </li>
               <li>
-                <Link href="/shop/roasted-hazelnut" className="hover:text-[#27140C] transition-colors">
+                <Link href="/shop#roasted-hazelnut" className="hover:text-[#27140C] transition-colors">
                   Roasted Hazelnut (100g)
                 </Link>
               </li>
@@ -131,7 +131,7 @@ export default function Footer() {
                   onClick={() => openWaitlist()}
                   className="hover:text-[#27140C] text-left transition-colors cursor-pointer text-[#C57D4C] font-bold flex items-center gap-1"
                 >
-                  <span>VIP 20% Pre-Order</span>
+                  <span>Get Early Access</span>
                   <Sparkles className="w-2.5 h-2.5" />
                 </button>
               </li>
@@ -146,23 +146,23 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 text-xs text-[#5C3222] font-medium">
               <li>
-                <Link href="/benefits#turkey-tail" className="hover:text-[#27140C] transition-colors">
-                  Turkey Tail (Gut pH)
+                <Link href="/benefits#functional-blend" className="hover:text-[#27140C] transition-colors">
+                  Turkey Tail
                 </Link>
               </li>
               <li>
-                <Link href="/benefits#lions-mane" className="hover:text-[#27140C] transition-colors">
-                  Lion&apos;s Mane (Focus)
+                <Link href="/benefits#functional-blend" className="hover:text-[#27140C] transition-colors">
+                  Lion&apos;s Mane
                 </Link>
               </li>
               <li>
-                <Link href="/benefits#cordyceps" className="hover:text-[#27140C] transition-colors">
-                  Cordyceps (ATP Energy)
+                <Link href="/benefits#functional-blend" className="hover:text-[#27140C] transition-colors">
+                  Cordyceps
                 </Link>
               </li>
               <li>
                 <Link href="/benefits" className="hover:text-[#27140C] transition-colors">
-                  100% Arabica (Low Acid)
+                  100% Arabica Coffee
                 </Link>
               </li>
             </ul>
@@ -176,18 +176,18 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 text-xs text-[#5C3222] font-medium">
               <li>
-                <Link href="/about" className="hover:text-[#27140C] transition-colors">
-                  Our Story &amp; Purpose
+                <Link href="/#story" className="hover:text-[#27140C] transition-colors">
+                  Why MYNE
                 </Link>
               </li>
               <li>
-                <Link href="/#routine" className="hover:text-[#27140C] transition-colors">
+                <Link href="/shop#preparation" className="hover:text-[#27140C] transition-colors">
                   5-Second Routine
                 </Link>
               </li>
               <li>
                 <Link href="/benefits" className="hover:text-[#27140C] transition-colors">
-                  Coffee vs. MYNE
+                  How MYNE Helps
                 </Link>
               </li>
               <li>

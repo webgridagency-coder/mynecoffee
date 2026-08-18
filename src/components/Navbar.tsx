@@ -32,7 +32,7 @@ export default function Navbar({ onOpenWaitlist }: NavbarProps) {
                 alt="MYNE Emblem"
                 width={48}
                 height={48}
-                className="object-contain h-11 sm:h-12 w-auto filter drop-shadow-sm group-hover:scale-105 transition-transform duration-300"
+                className="h-11 w-11 object-contain filter drop-shadow-sm transition-transform duration-300 group-hover:scale-105 sm:h-12 sm:w-12"
                 priority
               />
             </div>
@@ -52,10 +52,10 @@ export default function Navbar({ onOpenWaitlist }: NavbarProps) {
         {/* Center / Right Navigation Links (Matching Reference: ABOUT US, OUR PRODUCTS, COMMUNITY, VIP OFFERS) */}
         <nav className="hidden lg:flex items-center gap-9 text-xs sm:text-[13px] font-extrabold tracking-[0.18em] text-[#241209] uppercase">
           <Link
-            href="/about"
+            href="/"
             className="hover:text-[#C57D4C] transition-colors relative py-1 group"
           >
-            About Us
+            Home
             <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#C57D4C] transition-all duration-300 group-hover:w-full" />
           </Link>
           <Link
@@ -132,7 +132,7 @@ export default function Navbar({ onOpenWaitlist }: NavbarProps) {
       {mobileMenuOpen && (
         <div className="lg:hidden bg-[#F4EDE4] border-b border-black/10 px-6 py-6 space-y-4 animate-in slide-in-from-top-4 duration-200">
           <div className="flex flex-col space-y-4 text-sm font-black tracking-widest text-[#241209] uppercase">
-            <Link href="/about" onClick={() => setMobileMenuOpen(false)}>About Us</Link>
+            <Link href="/" onClick={() => setMobileMenuOpen(false)}>Home</Link>
             <Link href="/shop" onClick={() => setMobileMenuOpen(false)}>Our Products</Link>
             <Link href="/benefits" onClick={() => setMobileMenuOpen(false)}>Benefits</Link>
             <Link href="/blog" onClick={() => setMobileMenuOpen(false)}>Journal</Link>
@@ -144,7 +144,7 @@ export default function Navbar({ onOpenWaitlist }: NavbarProps) {
               className="text-left text-[#C57D4C] flex items-center gap-2"
             >
               <Sparkles className="w-4 h-4" />
-              <span>VIP Offers (20% Off Launch)</span>
+              <span>VIP Offers</span>
             </button>
           </div>
         </div>

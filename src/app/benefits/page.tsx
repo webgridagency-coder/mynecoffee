@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { BenefitsExperience } from "@/components/EditorialRouteScenes";
+import { BenefitsExperience } from "@/components/BriefAlignedRouteScenes";
 import MarketingShell from "@/components/MarketingShell";
 
 export const metadata: Metadata = {
   title: "Benefits | MYNE Superfoods",
-  description: "Explore the gut, focus, and steady-energy roles of MYNE Superfoods’ Turkey Tail, Lion’s Mane, and Cordyceps blend.",
+  description: "Discover how MYNE is designed to support everyday digestion, focus, mental alertness, and steady energy.",
 };
 
 export default function BenefitsPage() {

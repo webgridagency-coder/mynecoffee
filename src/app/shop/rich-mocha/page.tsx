@@ -5,7 +5,7 @@ import ProductDetailPage from "@/components/ProductDetailPage";
 export const metadata: Metadata = {
   title: "Rich Mocha | MYNE Superfoods",
   description:
-    "Deep Belgian cocoa paired with bold 100% Arabica coffee, fortified with Turkey Tail, Lion's Mane, and Cordyceps extracts for sustained vitality and zero acidity.",
+    "A rich mocha experience pairing deep cocoa character with smooth Arabica coffee and MYNE's functional mushroom blend.",
 };
 
 export default function RichMochaPage() {

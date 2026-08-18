@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { ShopExperience } from "@/components/EditorialRouteScenes";
+import { ShopExperience } from "@/components/BriefAlignedRouteScenes";
 import MarketingShell from "@/components/MarketingShell";
 
 export const metadata: Metadata = {
   title: "Shop MYNE Superfoods | Coming Soon",
-  description: "Explore the Rich Mocha and Roasted Hazelnut MYNE Superfoods functional coffee blends and join the first-batch VIP waitlist.",
+  description: "Meet MYNE Rich Mocha and Roasted Hazelnut instant mushroom coffee blends, explore ingredients, and see how simple they are to prepare.",
 };
 
 export default function ShopPage() {

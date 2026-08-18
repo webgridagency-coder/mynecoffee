@@ -16,11 +16,9 @@ import {
   ShieldCheck,
   Leaf,
   Clock,
-  Droplets,
   Check,
   X,
   Activity,
-  Flame,
   Smile,
   CheckCircle2,
   Layers,
@@ -28,9 +26,7 @@ import {
   Timer,
   TrendingUp,
   Gauge,
-  BatteryCharging,
   ChevronRight,
-  Award,
 } from "lucide-react";
 import { useWaitlist } from "@/components/WaitlistContext";
 

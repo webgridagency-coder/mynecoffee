@@ -5,7 +5,7 @@ import ProductDetailPage from "@/components/ProductDetailPage";
 export const metadata: Metadata = {
   title: "Roasted Hazelnut | MYNE Superfoods",
   description:
-    "Smooth, aromatic roasted hazelnut notes paired with rich 100% Arabica coffee, enriched with dual-extracted Turkey Tail, Lion's Mane, and Cordyceps extracts.",
+    "A comforting hazelnut experience with warm roasted-nut flavour, smooth Arabica coffee, and MYNE's functional mushroom blend.",
 };
 
 export default function RoastedHazelnutPage() {

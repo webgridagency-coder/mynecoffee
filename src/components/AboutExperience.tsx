@@ -19,8 +19,6 @@ import {
   Flame,
   Clock,
   ChevronRight,
-  Smile,
-  Layers,
   MapPin,
 } from "lucide-react";
 import { useWaitlist } from "@/components/WaitlistContext";

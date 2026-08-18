@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
-import { RotateCw, Sparkles, ArrowRight, MessageCircle, Share2, Globe } from "lucide-react";
+import { RotateCw, Sparkles, ArrowRight, Share2, Globe } from "lucide-react";
 import { useWaitlist } from "@/components/WaitlistContext";
 
 interface HeroSectionProps {
@@ -59,27 +59,11 @@ export default function HeroSection({ onOpenWaitlist }: HeroSectionProps) {
   const productData = {
     mocha: {
       name: "Rich Mocha",
-      headlineLine1: "RICH",
-      headlineLine2: "MOCHA",
-      tagline: "BELGIAN COCOA BLEND",
-      description:
-        "Deep, indulgent cocoa meets bold 100% Arabica coffee, blended with Cordyceps, Turkey Tail, and Lion’s Mane extracts. A smooth functional brew crafted for clean energy, clear focus, and your daily coffee ritual.",
-      subtitle: "100g • 30 Servings",
-      notes: "Deep Belgian Cocoa & Bold Arabica",
       image: "/images/rich mocha front.png",
-      badgeColor: "#C57D4C",
     },
     hazelnut: {
       name: "Roasted Hazelnut",
-      headlineLine1: "ROASTED",
-      headlineLine2: "HAZELNUT",
-      tagline: "AROMATIC NUTTY BLEND",
-      description:
-        "Smooth roasted hazelnut meets rich 100% Arabica coffee, blended with Cordyceps, Turkey Tail, and Lion’s Mane extracts. A balanced functional brew crafted for clean energy, clear focus, and a smoother daily coffee ritual.",
-      subtitle: "100g • 30 Servings",
-      notes: "Aromatic Nutty & Smooth Golden Finish",
       image: "/images/roosted hazelnut front.png",
-      badgeColor: "#D89B52",
     },
   };
 
@@ -124,7 +108,7 @@ export default function HeroSection({ onOpenWaitlist }: HeroSectionProps) {
           <div className="inline-flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-[#C57D4C] flex-shrink-0" />
             <span className="font-caveat text-2xl sm:text-[28px] text-[#8E4D28] font-bold tracking-wide leading-none">
-              100% Arabica × Triple Functional Mushrooms
+              digestion · focus · steady energy
             </span>
           </div>
 
@@ -135,18 +119,20 @@ export default function HeroSection({ onOpenWaitlist }: HeroSectionProps) {
               transform: `translate3d(${mousePos.x * -8}px, ${mousePos.y * -6}px, 0)`,
             }}
           >
-            <span className="text-5xl sm:text-7xl md:text-8xl lg:text-[96px] xl:text-[108px] font-black uppercase font-outfit tracking-tight leading-[0.88] transition-all duration-300 text-texture-coffee">
-              {activeProduct.headlineLine1}
+            <span className="text-[clamp(3.1rem,7.4vw,6.8rem)] font-black uppercase font-outfit tracking-[-0.065em] leading-[0.82] text-texture-coffee">
+              Bloating.
             </span>
-
-            <span className="text-5xl sm:text-7xl md:text-8xl lg:text-[96px] xl:text-[108px] font-black uppercase font-outfit tracking-tight leading-[0.88] mt-1 sm:mt-2 transition-all duration-300 text-texture-coffee">
-              {activeProduct.headlineLine2}
+            <span className="text-[clamp(3.1rem,7.4vw,6.8rem)] font-black uppercase font-outfit tracking-[-0.065em] leading-[0.82] text-texture-coffee">
+              Brain Fog.
+            </span>
+            <span className="text-[clamp(3.1rem,7.4vw,6.8rem)] font-black uppercase font-outfit tracking-[-0.065em] leading-[0.82] text-texture-coffee">
+              Energy Drops.
             </span>
           </div>
 
           {/* Brand Story Matter with Dynamic Product Descriptions */}
           <p className="text-xs sm:text-sm md:text-[15px] font-medium leading-relaxed text-[#5C3222] max-w-lg min-h-[64px] transition-all duration-300">
-            {activeProduct.description}
+            Modern life can leave you feeling uncomfortable, unfocused, and low on energy. Meet MYNE—a delicious instant mushroom coffee designed to support digestion, focus, and steady energy as part of your everyday routine.
           </p>
 
           {/* Primary Action Button (Matching Reference 'BUY NOW' Pill) */}
@@ -158,7 +144,7 @@ export default function HeroSection({ onOpenWaitlist }: HeroSectionProps) {
               {/* Shimmer Light Sweep */}
               <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent" />
               
-              <span>Join VIP List • 20% Off</span>
+              <span>Get Early Access</span>
               <ArrowRight className="w-4 h-4 text-[#D89B52] group-hover:translate-x-1 transition-transform" />
             </button>
 
@@ -187,10 +173,14 @@ export default function HeroSection({ onOpenWaitlist }: HeroSectionProps) {
             </div>
           </div>
 
+          <p className="-mt-2 text-[10px] font-black uppercase tracking-[0.18em] text-[#8E4D28]">
+            Launching soon in India
+          </p>
+
           {/* Handwritten Cursive Script Accent (Matching Reference: 'wake up and smell the coffee') */}
           <div className="pt-2 sm:pt-4">
             <span className="font-caveat text-2xl sm:text-3xl text-[#8E4D28] tracking-wide transform -rotate-3 inline-block">
-              wake up and smell the superfood coffee
+              your day doesn&apos;t have to feel this way
             </span>
           </div>
 
@@ -378,7 +368,7 @@ export default function HeroSection({ onOpenWaitlist }: HeroSectionProps) {
           {/* Right Handwritten Cursive Accent */}
           <div className="absolute -bottom-2 right-4 sm:right-8 z-30 hidden sm:block">
             <span className="font-caveat text-xl sm:text-2xl text-[#D89B52] tracking-wide transform rotate-3 inline-block">
-              no bloat · no crash
+              made for how you want to feel
             </span>
           </div>
 
@@ -400,29 +390,29 @@ export default function HeroSection({ onOpenWaitlist }: HeroSectionProps) {
           <div className="flex items-center animate-marquee whitespace-nowrap group-hover:[animation-play-state:paused] cursor-pointer">
             {[
               "100% Arabica Coffee",
-              "Turkey Tail (Zero Bloat & Gut Comfort)",
-              "Lion's Mane (Laser Sharp Focus)",
-              "Cordyceps (Clean ATP Stamina)",
-              "No Acidic Stomach Burn",
-              "50% Less Caffeine (~50mg)",
-              "10.8 kcal & Zero Sugar",
-              "100% Vegan & Plant Based",
-              "Crafted in Small Batches",
-              "Gluten Free Ingredients",
-              "FSSAI Certified",
-              "Pure Daily Splash",
+              "Supports Everyday Digestion",
+              "Supports Focus & Mental Alertness",
+              "Supports Steady Energy",
+              "Delicious Instant Mushroom Coffee",
+              "Turkey Tail Functional Mushroom",
+              "Lion's Mane Functional Mushroom",
+              "Cordyceps Functional Mushroom",
+              "Simple Daily Wellness",
+              "Hot or Cold · Made Your Way",
+              "Launching Soon in India",
+              "Simple · Delicious · Functional",
               "100% Arabica Coffee",
-              "Turkey Tail (Zero Bloat & Gut Comfort)",
-              "Lion's Mane (Laser Sharp Focus)",
-              "Cordyceps (Clean ATP Stamina)",
-              "No Acidic Stomach Burn",
-              "50% Less Caffeine (~50mg)",
-              "10.8 kcal & Zero Sugar",
-              "100% Vegan & Plant Based",
-              "Crafted in Small Batches",
-              "Gluten Free Ingredients",
-              "FSSAI Certified",
-              "Pure Daily Splash",
+              "Supports Everyday Digestion",
+              "Supports Focus & Mental Alertness",
+              "Supports Steady Energy",
+              "Delicious Instant Mushroom Coffee",
+              "Turkey Tail Functional Mushroom",
+              "Lion's Mane Functional Mushroom",
+              "Cordyceps Functional Mushroom",
+              "Simple Daily Wellness",
+              "Hot or Cold · Made Your Way",
+              "Launching Soon in India",
+              "Simple · Delicious · Functional",
             ].map((benefit, i) => (
               <div
                 key={i}
@@ -447,7 +437,7 @@ export default function HeroSection({ onOpenWaitlist }: HeroSectionProps) {
           <span className="inline-block w-4 h-6 rounded-full border-2 border-[#5C3222]/40 relative">
             <span className="w-1 h-1.5 bg-[#5C3222] rounded-full absolute top-1 left-1/2 -translate-x-1/2 animate-bounce" />
           </span>
-          <span>Scroll to explore the science & benefits</span>
+          <span>Scroll to see a simpler way forward</span>
         </div>
 
         {/* Right: Social & Location Meta on Dark Split */}
